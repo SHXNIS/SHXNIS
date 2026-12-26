@@ -7,12 +7,13 @@
 
 
 
-<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/19a1cf5f-4ace-4cab-83b8-151f08d71c33" />
+<img width="2000" height="1000" alt="image" src="https://github.com/user-attachments/assets/363778c6-546e-485a-8aa7-717b47da544f" />
+
 
 
 
 <p align="center">
-$\texttt{\color{#DC143C}ℜ𝔢𝔫 . 刃}$
+$\texttt{\color{#DC143C}沈王爷 }$
  
  <p align="center">
 $\texttt{\color{#DC143C}Mail Box:}$
