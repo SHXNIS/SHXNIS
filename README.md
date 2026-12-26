@@ -44,7 +44,7 @@ $\texttt{\color{#550816 }Mail Box:}$
 <a href="https://github.com/marvelous-pt" target="_blank">marvelous-pt<a/>
 <a href="https://github.com/pony-town-nominations" target="_blank">Pony-Town-Nominations<a/> </details>
 
-<details><summary>$\color{#880808}{\textsf{My Spider Lilies.}}$</summary>
+<details><summary>$\color{#880808}{\textsf{My apprentices.}}$</summary>
     
 <p align="Center">
  <a href="https://github.com/haloprayers" target="_blank">haloprayers<a/>
