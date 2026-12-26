@@ -1,6 +1,7 @@
 <div align=center> 
  
-<img width="1280" height="167" alt="image" src="https://github.com/user-attachments/assets/5c000040-0ca7-4cb4-8f95-6abda4b2019b" />
+<img width="2048" height="204" alt="image" src="https://github.com/user-attachments/assets/5a511f5c-24d3-4ba5-a608-466bf9fcd3ec" />
+
 
 
 
@@ -9,14 +10,15 @@
 
 <img width="2000" height="1000" alt="image" src="https://github.com/user-attachments/assets/363778c6-546e-485a-8aa7-717b47da544f" />
 
+<img width="1280" height="102" alt="image" src="https://github.com/user-attachments/assets/09431044-1676-44de-938a-d758a9367652" />
 
 
 
 <p align="center">
-$\texttt{\color{#DC143C}沈王爷 }$
+$\texttt{\color{#8c0000}沈王爷 , 沈 }$
  
  <p align="center">
-$\texttt{\color{#DC143C}Mail Box:}$
+$\texttt{\color{#550816 }Mail Box:}$
  <a href="https://docs.google.com/forms/d/e/1FAIpQLSejninpZUFVoMeqeQrJ6Wbp67L4sXDPslWozPyjdIex9sxZvg/viewform?usp=dialog" target="_blank">𝕻𝖔𝖓𝖞 𝕲𝖎𝖋𝖙𝖎𝖓𝖌<a/> </details>
 
 <p align="center">
@@ -26,21 +28,14 @@ $\texttt{\color{#DC143C}Mail Box:}$
 </p>
 
  <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Merriweather&duration=9000&pause=900&color=800000&center=true&width=1000&lines=...+I+don't+know+you.+Consider+that+a+good+thing.;I'll+catch+you+soon.;+Go.+When+the+mara+strikes,+you+don't+want+to+be+next+to+me.;By+banding+together,+we+reach+our+goals."" " />
+  <img src="https://readme-typing-svg.demolab.com?font=Merriweather&duration=9000&pause=900&color=800000&center=true&width=1000&lines=Search+the+farthest+villages.+Find+more+metal!+China+will+be+mine...;Show-off...;The+only+reason+you're+still+alive+is+that+I+find+your+stupidity...+mildly+amusing.;The+dead+exist+in+the+past,+and+I+must+tend+to+the+future.;Happiness...+must+be+taken.+And+I+will+take+mine."" " />
 </p>
 
 
 
-<p align="Right">
-<img width="294" height="309" alt="image" src="https://github.com/user-attachments/assets/9e49a2cd-ad99-4625-93cc-6e414d768453" />
-
-
 </sub></sup>
     <p align="center">
-   ![Github Views](https://views.igorkowalczyk.dev/api/badge/Y1NGXING?label=𝙿𝚎𝚝𝚊𝚕𝚜&labelColor=800020&color=4A0404)
-
-<p align="Left">
-<img width="294" height="309" alt="image" src="https://github.com/user-attachments/assets/cddcd802-d967-4949-b076-e624b70d6d98" />
+   ![Github Views](https://views.igorkowalczyk.dev/api/badge/Y1NGXING?label=𝙿𝙰𝙽𝙳𝙰𝚂&labelColor=550816&color=6a040f)
 
 
  <details><summary>$\color{#880808}{\textsf{PT AWARDS}}$</summary>
@@ -63,7 +58,7 @@ $\texttt{\color{#DC143C}Mail Box:}$
 <a href="https://github.com/FoxiansTale" target="_blank">FoxiansTale<a/> </details>
 
 
-[<img width="240" height="240" alt="image" src="https://github.com/user-attachments/assets/293bc14d-e205-4cc3-b30c-e9ab2f72ade0" />](https://deathfollowsby.atabook.org) [<img width="240" height="240" alt="image" src="https://github.com/user-attachments/assets/2c43a9f1-25da-447b-a69a-9db8635d2329" />](https://deathfollowsby.carrd.co) [<img width="240" height="240" alt="image" src="https://github.com/user-attachments/assets/0807c58b-8481-4d56-b184-3cc457067463" />](https://vlry.straw.page)
+[ATA](https://deathfollowsby.atabook.org) [CARDD](https://deathfollowsby.carrd.co) [STRAWPAGE](https://vlry.straw.page)
 
 
 
@@ -78,7 +73,7 @@ $\texttt{\color{#DC143C}Mail Box:}$
 
 
 
-<img width="1280" height="167" alt="image" src="https://github.com/user-attachments/assets/da668453-68f4-475d-9629-f9a77e7e4806" />
+<img width="1280" height="129" alt="image" src="https://github.com/user-attachments/assets/627feb09-66ae-4405-927e-eb98258a68ba" />
 
 
 
