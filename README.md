@@ -58,7 +58,7 @@ $\texttt{\color{#550816 }Mail Box:}$
 <details><summary>$\color{#880808}{\textsf{My apprentices.}}$</summary>
     
 <p align="Center">
- <a href="https://github.com/haloprayers" target="_blank">haloprayers<a/>
+ <a href="https://github.com/debolix" target="_blank">debolix<a/>
 <a href="https://github.com/aave-aarnivalkea" target="_blank">aave-aarnivalkea<a/>
 <a href="https://github.com/waltzofdeath" target="_blank">waltzofdeath<a/>
 <a href="https://github.com/furiosoreplicas" target="_blank">furiosoreplicas<a/>
