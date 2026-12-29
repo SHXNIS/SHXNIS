@@ -52,8 +52,8 @@ $\texttt{\color{#550816 }Mail Box:}$
  <details><summary>$\color{#880808}{\textsf{PT AWARDS}}$</summary>
   
   <p align="Center">
-<a href="https://github.com/marvelous-pt" target="_blank">marvelous-pt<a/>
-<a href="https://github.com/pony-town-nominations" target="_blank">Pony-Town-Nominations<a/> </details>
+<a href="https://github.com/marvelous-pt" target="_blank">marvelous-pt > Blade<a/>
+<a href="https://github.com/pony-town-nominations" target="_blank">Pony-Town-Nominations > Blade<a/> </details>
 
 <details><summary>$\color{#880808}{\textsf{My apprentices.}}$</summary>
     
